@@ -1,0 +1,154 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://kasane-samples.ldas.jp/gardos-tower/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Gardoš tower (3D Gaussian splats)"
+    ],
+    "ja": [
+      "ガルドシュ塔（3D ガウシアンスプラット）"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Gardoš tower in Zemun, Belgrade, Serbia, made from 206 drone photos taken on 21 January 2026. About 650,000 Gaussians."
+    ],
+    "ja": [
+      "セルビアのベオグラード、ゼムン地区にあるガルドシュ塔。2026 年 1 月 21 日にドローンで撮影した写真 206 枚から作られた、約 65 万個のガウシアンによる 3D 表現。"
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Creator"
+        ],
+        "ja": [
+          "作者"
+        ]
+      },
+      "value": {
+        "none": [
+          "Mladen Milić"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source"
+        ],
+        "ja": [
+          "出典"
+        ]
+      },
+      "value": {
+        "none": [
+          "<a href=\"https://doi.org/10.5281/zenodo.25243908\">Gardoš tower, Zemun: drone Gaussian splat (Zenodo)</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Changes"
+        ],
+        "ja": [
+          "変更点"
+        ]
+      },
+      "value": {
+        "en": [
+          "None to the file. This manifest turns the scene 180 degrees so that it stands upright"
+        ],
+        "ja": [
+          "ファイルは変更なし。上下が正しく見えるよう、この Manifest で 180 度回転"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Format"
+        ],
+        "ja": [
+          "形式"
+        ]
+      },
+      "value": {
+        "none": [
+          "3D Gaussian splats (.splat)"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/licenses/by-nc/4.0/",
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ],
+      "ja": [
+        "帰属"
+      ]
+    },
+    "value": {
+      "en": [
+        "<a href=\"https://doi.org/10.5281/zenodo.25243908\">Gardoš tower, Zemun: drone Gaussian splat</a> by Mladen Milić, licensed under <a href=\"http://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>."
+      ],
+      "ja": [
+        "Mladen Milić「<a href=\"https://doi.org/10.5281/zenodo.25243908\">Gardoš tower, Zemun: drone Gaussian splat</a>」（<a href=\"http://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>）"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "https://kasane-samples.ldas.jp/gardos-tower/manifest.json/scene/1",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "Tower"
+        ],
+        "ja": [
+          "塔"
+        ]
+      },
+      "items": [
+        {
+          "id": "https://kasane-samples.ldas.jp/gardos-tower/manifest.json/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://kasane-samples.ldas.jp/gardos-tower/manifest.json/scene/1/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://kasane-samples.ldas.jp/gardos-tower/gardos-tower.splat",
+                  "type": "Model",
+                  "format": "application/octet-stream"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 180,
+                    "y": 0,
+                    "z": 0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://kasane-samples.ldas.jp/gardos-tower/manifest.json/scene/1",
+                "type": "Scene"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

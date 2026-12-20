@@ -1,0 +1,164 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://kasane-samples.ldas.jp/utah-capitol/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Utah State Capitol (point cloud)"
+    ],
+    "ja": [
+      "ユタ州議事堂（点群）"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Airborne lidar point cloud of the Utah State Capitol in Salt Lake City. 3,481,512 points."
+    ],
+    "ja": [
+      "ソルトレイクシティにあるユタ州議事堂の、航空レーザー測量による点群。3,481,512 点。"
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Data provider"
+        ],
+        "ja": [
+          "データ提供"
+        ]
+      },
+      "value": {
+        "en": [
+          "State of Utah and partners, distributed by OpenTopography"
+        ],
+        "ja": [
+          "ユタ州と協力機関（OpenTopography が配布）"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source"
+        ],
+        "ja": [
+          "出典"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://object.cloud.sdsc.edu/v1/AUTH_opentopography/www/education/MatlabTopo/Utah_state_capitol.laz\">Utah_state_capitol.laz</a> (OpenTopography). Probably an extract of <a href=\"https://doi.org/10.5069/G9TH8JNQ\">State of Utah Acquired Lidar Data - Wasatch Front</a>, identified by its location"
+        ],
+        "ja": [
+          "<a href=\"https://object.cloud.sdsc.edu/v1/AUTH_opentopography/www/education/MatlabTopo/Utah_state_capitol.laz\">Utah_state_capitol.laz</a>（OpenTopography）。位置から、<a href=\"https://doi.org/10.5069/G9TH8JNQ\">State of Utah Acquired Lidar Data - Wasatch Front</a> の一部とみられる"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Changes"
+        ],
+        "ja": [
+          "変更点"
+        ]
+      },
+      "value": {
+        "en": [
+          "Converted from LAZ to the Potree format"
+        ],
+        "ja": [
+          "LAZ から Potree 形式に変換"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Coordinate system"
+        ],
+        "ja": [
+          "座標系"
+        ]
+      },
+      "value": {
+        "none": [
+          "NAD83 / UTM zone 12N (EPSG:26912), NAVD88"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Format"
+        ],
+        "ja": [
+          "形式"
+        ]
+      },
+      "value": {
+        "none": [
+          "Potree 1.7 (cloud.js)"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/licenses/by/4.0/",
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ],
+      "ja": [
+        "帰属"
+      ]
+    },
+    "value": {
+      "en": [
+        "Lidar data from the State of Utah and partners, distributed by <a href=\"https://opentopography.org/\">OpenTopography</a> (<a href=\"https://doi.org/10.5069/G9TH8JNQ\">doi:10.5069/G9TH8JNQ</a>), <a href=\"http://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Converted to the Potree format."
+      ],
+      "ja": [
+        "ユタ州と協力機関のレーザー測量データ（<a href=\"https://opentopography.org/\">OpenTopography</a> 配布、<a href=\"https://doi.org/10.5069/G9TH8JNQ\">doi:10.5069/G9TH8JNQ</a>、<a href=\"http://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>）を Potree 形式に変換"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "https://kasane-samples.ldas.jp/utah-capitol/manifest.json/scene/1",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "Capitol"
+        ],
+        "ja": [
+          "議事堂"
+        ]
+      },
+      "items": [
+        {
+          "id": "https://kasane-samples.ldas.jp/utah-capitol/manifest.json/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://kasane-samples.ldas.jp/utah-capitol/manifest.json/scene/1/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://kasane-samples.ldas.jp/utah-capitol/potree/cloud.js",
+                "type": "Model",
+                "format": "application/json"
+              },
+              "target": {
+                "id": "https://kasane-samples.ldas.jp/utah-capitol/manifest.json/scene/1",
+                "type": "Scene"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
