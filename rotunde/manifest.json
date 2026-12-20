@@ -1,0 +1,143 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://kasane-samples.ldas.jp/rotunde/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Rotunde-Brunnen (3D Tiles)"
+    ],
+    "ja": [
+      "ロトゥンデの噴水（3D Tiles）"
+    ]
+  },
+  "summary": {
+    "en": [
+      "3D model of the monumental fountain that stood in the Rotunde at the 1873 World's Fair in Vienna, now the Franz Josef Fountain in the Graz City Park. Split into 3D Tiles with three levels of detail."
+    ],
+    "ja": [
+      "1873 年のウィーン万国博覧会で、会場のロトゥンデに置かれた噴水の 3D モデル。現在はグラーツの市立公園にある。3 段階の詳細度をもつ 3D Tiles に分割したもの。"
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Creator of the 3D model"
+        ],
+        "ja": [
+          "3D モデルの作者"
+        ]
+      },
+      "value": {
+        "none": [
+          "<a href=\"https://sketchfab.com/www.noe-3d.at\">noe-3d.at</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source"
+        ],
+        "ja": [
+          "出典"
+        ]
+      },
+      "value": {
+        "none": [
+          "<a href=\"https://sketchfab.com/3d-models/rotunde-brunnen-e41df9ccfb674238b06a0640567d6c2d\">Rotunde-Brunnen (Sketchfab)</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Changes"
+        ],
+        "ja": [
+          "変更点"
+        ]
+      },
+      "value": {
+        "en": [
+          "Converted to 3D Tiles (split into tiles, with simplified levels of detail)"
+        ],
+        "ja": [
+          "3D Tiles に変換（タイルに分割し、簡略化した段階を追加）"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Format"
+        ],
+        "ja": [
+          "形式"
+        ]
+      },
+      "value": {
+        "none": [
+          "3D Tiles 1.1 (b3dm)"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/licenses/by-nc/4.0/",
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ],
+      "ja": [
+        "帰属"
+      ]
+    },
+    "value": {
+      "en": [
+        "<a href=\"https://sketchfab.com/3d-models/rotunde-brunnen-e41df9ccfb674238b06a0640567d6c2d\">Rotunde-Brunnen</a> by <a href=\"https://sketchfab.com/www.noe-3d.at\">noe-3d.at</a>, licensed under <a href=\"http://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>. Converted to 3D Tiles."
+      ],
+      "ja": [
+        "<a href=\"https://sketchfab.com/www.noe-3d.at\">noe-3d.at</a>「<a href=\"https://sketchfab.com/3d-models/rotunde-brunnen-e41df9ccfb674238b06a0640567d6c2d\">Rotunde-Brunnen</a>」（<a href=\"http://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>）を 3D Tiles に変換"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "https://kasane-samples.ldas.jp/rotunde/manifest.json/scene/1",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "Fountain"
+        ],
+        "ja": [
+          "噴水"
+        ]
+      },
+      "items": [
+        {
+          "id": "https://kasane-samples.ldas.jp/rotunde/manifest.json/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://kasane-samples.ldas.jp/rotunde/manifest.json/scene/1/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://kasane-samples.ldas.jp/rotunde/tiles/tileset.json",
+                "type": "Model",
+                "format": "application/3dtiles+json"
+              },
+              "target": {
+                "id": "https://kasane-samples.ldas.jp/rotunde/manifest.json/scene/1",
+                "type": "Scene"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
